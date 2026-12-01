@@ -1,0 +1,18 @@
+# ==========================================
+# Myanmar Smart Car Parking System
+# Local Desktop Application Dependencies
+# ==========================================
+
+# Desktop GUI
+PySide6
+
+# Computer Vision and Image Processing
+opencv-python
+numpy
+Pillow
+
+# Kaggle API - needed only when using Cloud Mode
+kaggle
+
+# YOLO - needed for Local Desktop AI Inference
+ultralytics>=8.3

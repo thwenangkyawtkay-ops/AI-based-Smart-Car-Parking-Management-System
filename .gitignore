@@ -1,0 +1,36 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Secrets and credentials
+.env
+kaggle.json
+.kaggle/
+
+# Trained model weights
+*.pt
+*.onnx
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated outputs and cache
+output_videos/
+.cache/
+runs/
+results/
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE settings
+.vscode/
+.idea/
