@@ -198,7 +198,7 @@ Smart-Car-Parking-System/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/thwenangkyaw-ops/Smart-Car-Parking-System.git
+git clone https://github.com/thwenangkyawtkay-ops/Smart-Car-Parking-System.git
 ```
 
 ### Step 2: Open the Project Folder
